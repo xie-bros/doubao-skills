@@ -16,7 +16,7 @@
 Transcript: General Theory of Reflexivity
 The following is a transcript of a lecture given by George Soros at Central European University
 on October 26, 2009.
-In the course of my life, I have developed a conceptual framework which has helped me both to
+In the course of my life, I have developed a conceptual framework which has helped me both
 make money as a hedge fund manager and to spend money as a policy oriented philanthropist.
 But the framework itself is not about money, it is about the relationship between thinking and
 reality, a subject that has been extensively studied by philosophers from early on.
@@ -282,7 +282,8 @@ which reinforce the distortion.
 I realize that this is all very abstract and difficult to follow. It would make it much easier if I
 gave some concrete examples. But you will have to bear with me. I want to make a different
 point and the fact that it is difficult to follow abstract arguments helps me make it. In dealing
-with subjects like reality or thinking or the relationship between the two, it's easy to get confused
+with
+subjects like reality or thinking or the relationship between the two, it's easy to get confused
 and formulate problems the wrong way. So misinterpretations and misconceptions can play a
 very important role in human affairs. The recent financial crisis can be attributed to a mistaken
 interpretation of how financial markets work. I shall discuss that in the next lecture. In the third
